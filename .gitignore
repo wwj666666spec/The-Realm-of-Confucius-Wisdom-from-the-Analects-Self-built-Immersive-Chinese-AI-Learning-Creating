@@ -1,0 +1,7 @@
+rag/.env
+rag/output/
+rag/*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+参考/
